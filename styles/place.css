@@ -1,0 +1,86 @@
+:root {
+    --primary-color: #006b3f;
+    --secondary-color: #ffffff;
+    --accent-color: #004d2c;
+    --text-color: #1a1a1a;
+    --card-bg: rgba(255, 255, 255, 0.92);
+    --font-main: 'Poppins', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-main);
+    color: var(--text-color);
+    background-color: var(--secondary-color);
+    line-height: 1.5;
+}
+
+header {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    text-align: center;
+    padding: 1.25rem 1rem;
+    border-bottom: 10px solid var(--accent-color);
+}
+
+header h1 {
+    font-size: 2rem;
+    letter-spacing: 1px;
+}
+
+.hero img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.card {
+    padding: 1.5rem 1rem;
+    text-align: center;
+    border-bottom: 1px solid #dcdcdc;
+}
+
+.card h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: var(--primary-color);
+}
+
+.weather-icon-mobile {
+    display: block;
+    margin: 0 auto 1rem auto;
+}
+
+dl {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.4rem 0.75rem;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+dt {
+    font-weight: 700;
+    text-align: right;
+}
+
+dd {
+    text-align: left;
+}
+
+footer {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    text-align: center;
+    padding: 1.25rem 1rem;
+    font-size: 0.9rem;
+}
+
+footer p+p {
+    margin-top: 0.35rem;
+}
