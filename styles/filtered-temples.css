@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Open Sans', sans-serif;
+  background-color: #f8f9fa;
+  color: #212529;
+  line-height: 1.6;
+}
+
+h1,
+h3,
+.site-title {
+  font-family: 'Montserrat', sans-serif;
+}
+
+header {
+  background-color: #1b365d; /* Deep Navy - high contrast with white text */
+  color: #ffffff;
+  padding: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.site-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+#menu {
+  font-size: 1.8rem;
+  border: none;
+  background: none;
+  color: #ffffff;
+  cursor: pointer;
+  padding: 0.25rem 0.5rem;
+}
+
+#menu::before {
+  content: "☰";
+}
+
+#menu.open::before {
+  content: "✖";
+}
+
+.navigation {
+  display: none; /* Hidden by default on mobile */
+  flex-direction: column;
+  width: 100%;
+  margin-top: 1rem;
+}
+
+.navigation.open {
+  display: flex; /* Shown when toggled via JS */
+}
+
+.navigation a {
+  color: #ffffff;
+  text-decoration: none;
+  text-align: center;
+  padding: 0.75rem;
+  font-weight: 600;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.navigation a:hover,
+.navigation a.active {
+  background-color: #f4d03f; /* Gold accent */
+  color: #1b365d; /* High contrast text on hover */
+}
+
+main {
+  max-width: 1100px;
+  margin: 1.5rem auto;
+  padding: 0 1rem;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #1b365d;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr; /* Single column on mobile */
+  gap: 1.5rem;
+}
+
+.temple-card {
+  background-color: #ffffff;
+  border: 1px solid #dee2e6;
+  border-radius: 6px;
+  padding: 1rem;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.temple-card h3 {
+  color: #1b365d;
+  margin-bottom: 0.5rem;
+}
+
+.temple-card p {
+  font-size: 0.9rem;
+  margin-bottom: 0.25rem;
+}
+
+.temple-card .label {
+  font-weight: 600;
+  color: #495057;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+}
+
+.temple-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-top: 0.75rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+footer {
+  background-color: #1b365d;
+  color: #ffffff;
+  text-align: center;
+  padding: 1.25rem 1rem;
+  margin-top: 2rem;
+  font-size: 0.95rem;
+}
+
+#lastModified {
+  color: #f4d03f;
+  font-size: 0.85rem;
+  margin-top: 0.25rem;
+}
