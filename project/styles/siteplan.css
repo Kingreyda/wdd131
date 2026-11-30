@@ -1,4 +1,4 @@
---- ### 2. Updated `project/styles/siteplan.css` ```css * {
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -91,6 +91,23 @@ code {
     height: 55px;
     border-radius: 4px;
     margin-bottom: 0.5rem;
+}
+
+.swatch-navy {
+    background-color: #1B365D;
+}
+
+.swatch-gold {
+    background-color: #D4AF37;
+}
+
+.swatch-white {
+    background-color: #FFFFFF;
+    border: 1px solid #CED4DA;
+}
+
+.swatch-charcoal {
+    background-color: #212529;
 }
 
 .font-heading-sample {
