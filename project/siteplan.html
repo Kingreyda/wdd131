@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="WDD 131 Website Planning Document for Alliance Nest Youth Multi-Sport Community Hub">
+    <meta name="author" content="King David Olaribigbe">
+    <title>Site Plan - Alliance Nest</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/siteplan.css">
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+            <!-- Placeholder Gold & White SVG Logo (to be replaced with official Alliance Nest logo) -->
+            <svg class="logo" width="54" height="54" viewBox="0 0 64 64" role="img"
+                aria-label="Alliance Nest Placeholder Logo">
+                <circle cx="32" cy="32" r="30" fill="#FFFFFF" stroke="#D4AF37" stroke-width="3" />
+                <path d="M16 38 C16 24, 48 24, 48 38" stroke="#1B365D" stroke-width="4" fill="none"
+                    stroke-linecap="round" />
+                <path d="M22 43 C26 47, 38 47, 42 43" stroke="#D4AF37" stroke-width="3.5" fill="none"
+                    stroke-linecap="round" />
+                <circle cx="32" cy="21" r="5" fill="#D4AF37" />
+            </svg>
+            <div>
+                <span class="doc-label">WEBSITE PLANNING DOCUMENT</span>
+                <h1>Alliance Nest</h1>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <h2>Site Name</h2>
+            <p><strong>Alliance Nest</strong> — This name represents a welcoming, open-space youth community hub where
+                young people gather to socialize, stay connected, and play recreational sports such as badminton and
+                volleyball. The gold-and-white emblem above serves as a temporary placeholder until the official
+                community logo file is added.</p>
+            <p>Possible domain: <code>alliancenest.org</code></p>
+        </section>
+
+        <section>
+            <h2>Site Purpose</h2>
+            <p>The site serves as a central digital hub for Alliance Nest members to stay in touch between physical
+                meetups. It provides recaps and highlights from past community meetings, open-space activity schedules,
+                a filterable announcements board by sport or event type, a local announcement submission form, and
+                direct WhatsApp links so members can easily connect and coordinate games.</p>
+        </section>
+
+        <section>
+            <h2>Scenarios</h2>
+            <ul>
+                <li>When and where is the next open-space badminton or volleyball meetup happening?</li>
+                <li>How can I quickly message a game coordinator or fellow member on WhatsApp to join a match?</li>
+                <li>What highlights and announcements were shared during our last physical community meeting?</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Color Schema</h2>
+            <p>Inspired by Alliance Nest's <strong>gold and white</strong> community branding, paired with deep navy for
+                accessible readability and high contrast:</p>
+            <div class="color-grid">
+                <div class="color-card">
+                    <div class="swatch" style="background-color: #1B365D;"></div>
+                    <p><strong>#1B365D (Deep Navy)</strong><br>Header, footer, primary headings</p>
+                </div>
+                <div class="color-card">
+                    <div class="swatch" style="background-color: #D4AF37;"></div>
+                    <p><strong>#D4AF37 (Royal Gold)</strong><br>Logo, borders, active accents, badges</p>
+                </div>
+                <div class="color-card">
+                    <div class="swatch" style="background-color: #FFFFFF; border: 1px solid #CED4DA;"></div>
+                    <p><strong>#FFFFFF (Pure White)</strong><br>Card surfaces, header text, logo base</p>
+                </div>
+                <div class="color-card">
+                    <div class="swatch" style="background-color: #212529;"></div>
+                    <p><strong>#212529 (Charcoal)</strong><br>Body paragraph text</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Typography</h2>
+            <p class="font-heading-sample"><strong>Heading Font — Montserrat (600, 700):</strong> Used for the site
+                title, navigation links, and section headings.</p>
+            <p class="font-body-sample"><strong>Body Font — Open Sans (400, 600):</strong> Used for all paragraphs,
+                scenario lists, schedules, and announcement card descriptions.</p>
+        </section>
+
+        <section>
+            <h2>Wireframes</h2>
+            <p>Visual layout blueprints for the <strong>Alliance Nest Home Page (<code>index.html</code>)</strong> in
+                mobile and desktop views:</p>
+
+            <div class="wireframe-grid">
+                <!-- MOBILE WIREFRAME -->
+                <figure class="wireframe-card">
+                    <figcaption>Mobile View (375px)</figcaption>
+                    <svg viewBox="0 0 260 520" class="wireframe-svg" role="img" aria-label="Mobile Homepage Wireframe">
+                        <!-- Phone Frame -->
+                        <rect x="5" y="5" width="250" height="510" rx="14" fill="#FFFFFF" stroke="#1B365D"
+                            stroke-width="2.5" />
+
+                        <!-- Header -->
+                        <rect x="15" y="15" width="230" height="40" fill="#1B365D" />
+                        <circle cx="33" cy="35" r="10" fill="#D4AF37" />
+                        <text x="52" y="39" fill="#FFFFFF" font-size="11" font-family="Montserrat, sans-serif"
+                            font-weight="bold">Alliance Nest</text>
+                        <text x="222" y="40" fill="#D4AF37" font-size="16" font-family="sans-serif">☰</text>
+
+                        <!-- Hero Banner -->
+                        <rect x="15" y="63" width="230" height="95" fill="#F1F3F5" stroke="#6C757D"
+                            stroke-dasharray="4" />
+                        <text x="130" y="98" text-anchor="middle" fill="#1B365D" font-size="11" font-weight="bold">Hero
+                            Banner Image</text>
+                        <rect x="65" y="112" width="130" height="26" rx="4" fill="#D4AF37" />
+                        <text x="130" y="129" text-anchor="middle" fill="#1B365D" font-size="10" font-weight="bold">Join
+                            on WhatsApp</text>
+
+                        <!-- Last Meeting Recap -->
+                        <rect x="15" y="168" width="230" height="80" fill="#F8F9FA" stroke="#6C757D"
+                            stroke-dasharray="4" />
+                        <text x="130" y="195" text-anchor="middle" fill="#1B365D" font-size="11" font-weight="bold">Last
+                            Physical Meeting Recap</text>
+                        <line x1="35" y1="210" x2="225" y2="210" stroke="#ADB5BD" stroke-width="2" />
+                        <line x1="35" y1="224" x2="205" y2="224" stroke="#ADB5BD" stroke-width="2" />
+
+                        <!-- Stacked Sport Cards -->
+                        <rect x="15" y="258" width="230" height="65" fill="#F8F9FA" stroke="#6C757D"
+                            stroke-dasharray="4" />
+                        <text x="130" y="286" text-anchor="middle" fill="#1B365D" font-size="10"
+                            font-weight="bold">Badminton Highlights + WhatsApp</text>
+                        <line x1="45" y1="302" x2="215" y2="302" stroke="#D4AF37" stroke-width="2" />
+
+                        <rect x="15" y="331" width="230" height="65" fill="#F8F9FA" stroke="#6C757D"
+                            stroke-dasharray="4" />
+                        <text x="130" y="359" text-anchor="middle" fill="#1B365D" font-size="10"
+                            font-weight="bold">Volleyball Highlights + WhatsApp</text>
+                        <line x1="45" y1="375" x2="215" y2="375" stroke="#D4AF37" stroke-width="2" />
+
+                        <!-- Open Space Schedule -->
+                        <rect x="15" y="404" width="230" height="55" fill="#F8F9FA" stroke="#6C757D"
+                            stroke-dasharray="4" />
+                        <text x="130" y="435" text-anchor="middle" fill="#1B365D" font-size="10"
+                            font-weight="bold">Open-Space Hangout Schedule</text>
+
+                        <!-- Footer -->
+                        <rect x="15" y="467" width="230" height="38" fill="#1B365D" />
+                        <text x="130" y="490" text-anchor="middle" fill="#FFFFFF" font-size="9">Footer | Copyright |
+                            References</text>
+                    </svg>
+                </figure>
+
+                <!-- DESKTOP WIREFRAME -->
+                <figure class="wireframe-card">
+                    <figcaption>Desktop View (1024px+)</figcaption>
+                    <svg viewBox="0 0 460 360" class="wireframe-svg" role="img" aria-label="Desktop Homepage Wireframe">
+                        <!-- Browser Frame -->
+                        <rect x="5" y="5" width="450" height="350" rx="8" fill="#FFFFFF" stroke="#1B365D"
+                            stroke-width="2.5" />
+
+                        <!-- Header + Horizontal Nav -->
+                        <rect x="15" y="15" width="430" height="38" fill="#1B365D" />
+                        <circle cx="33" cy="34" r="10" fill="#D4AF37" />
+                        <text x="50" y="38" fill="#FFFFFF" font-size="11" font-family="Montserrat, sans-serif"
+                            font-weight="bold">Alliance Nest</text>
+                        <text x="432" y="38" text-anchor="end" fill="#FFFFFF" font-size="9">Home | Activities |
+                            Community Board</text>
+
+                        <!-- Full-Width Hero -->
+                        <rect x="15" y="61" width="430" height="82" fill="#F1F3F5" stroke="#6C757D"
+                            stroke-dasharray="4" />
+                        <text x="230" y="92" text-anchor="middle" fill="#1B365D" font-size="12"
+                            font-weight="bold">Full-Width Open-Space Hero Banner</text>
+                        <rect x="160" y="104" width="140" height="24" rx="4" fill="#D4AF37" />
+                        <rect x="160" y="104" width="140" height="24" rx="4" fill="#D4AF37" />
+                        <text x="230" y="120" text-anchor="middle" fill="#1B365D" font-size="10"
+                            font-weight="bold">Connect on WhatsApp</text>
+
+                        <!-- 2-Column Middle Section -->
+                        <rect x="15" y="152" width="210" height="65" fill="#F8F9FA" stroke="#6C757D"
+                            stroke-dasharray="4" />
+                        <text x="120" y="180" text-anchor="middle" fill="#1B365D" font-size="10" font-weight="bold">Last
+                            Physical Meeting Recap</text>
+                        <line x1="40" y1="196" x2="200" y2="196" stroke="#ADB5BD" stroke-width="2" />
+
+                        <rect x="235" y="152" width="210" height="65" fill="#F8F9FA" stroke="#6C757D"
+                            stroke-dasharray="4" />
+                        <text x="340" y="180" text-anchor="middle" fill="#1B365D" font-size="10"
+                            font-weight="bold">Weekly Open-Space Schedule</text>
+                        <line x1="260" y1="196" x2="420" y2="196" stroke="#ADB5BD" stroke-width="2" />
+
+                        <!-- 3-Column Sport Cards -->
+                        <rect x="15" y="226" width="138" height="75" fill="#F8F9FA" stroke="#6C757D"
+                            stroke-dasharray="4" />
+                        <text x="84" y="258" text-anchor="middle" fill="#1B365D" font-size="9.5"
+                            font-weight="bold">Badminton Card</text>
+                        <text x="84" y="274" text-anchor="middle" fill="#6C757D" font-size="8.5">+ WhatsApp DM</text>
+
+                        <rect x="161" y="226" width="138" height="75" fill="#F8F9FA" stroke="#6C757D"
+                            stroke-dasharray="4" />
+                        <text x="230" y="258" text-anchor="middle" fill="#1B365D" font-size="9.5"
+                            font-weight="bold">Volleyball Card</text>
+                        <text x="230" y="274" text-anchor="middle" fill="#6C757D" font-size="8.5">+ WhatsApp DM</text>
+
+                        <rect x="307" y="226" width="138" height="75" fill="#F8F9FA" stroke="#6C757D"
+                            stroke-dasharray="4" />
+                        <text x="376" y="258" text-anchor="middle" fill="#1B365D" font-size="9.5"
+                            font-weight="bold">Youth Hangout Card</text>
+                        <text x="376" y="274" text-anchor="middle" fill="#6C757D" font-size="8.5">+ WhatsApp DM</text>
+
+                        <!-- Footer -->
+                        <rect x="15" y="310" width="430" height="35" fill="#1B365D" />
+                        <text x="230" y="332" text-anchor="middle" fill="#FFFFFF" font-size="9.5">Footer | &copy; 2026
+                            Alliance Nest | References Link</text>
+                    </svg>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 | King David Olaribigbe | Alliance Nest Site Plan</p>
+    </footer>
+</body>
+
+</html>
