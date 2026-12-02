@@ -9,14 +9,4 @@
   .confirmation-box {
     padding: 2rem;
   }
-
-  .checkbox-group {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 0.5rem 1rem;
-  }
-
-  .checkbox-group legend {
-    grid-column: 1 / -1;
-  }
 }
