@@ -1,0 +1,212 @@
+:root {
+  --primary-color: #0f2942;     /* Deep Navy */
+  --primary-hover: #183d61;
+  --form-bg: #e6eef5;           /* Soft Slate/Ice Blue */
+  --page-bg: #f4f7fa;
+  --text-dark: #111827;
+  --text-light: #ffffff;
+  --accent-blue: #1d4ed8;
+  --req-red: #b91c1c;
+  --border-color: #94a3b8;
+  --font-heading: "Poppins", sans-serif;
+  --font-body: "Inter", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--text-dark);
+  background-color: var(--page-bg);
+  line-height: 1.5;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header, footer {
+  background-color: var(--primary-color);
+  color: var(--text-light);
+  text-align: center;
+  padding: 1.15rem 1rem;
+  max-width: 520px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+header h1, h2 {
+  font-family: var(--font-heading);
+  letter-spacing: 0.3px;
+}
+
+header h1 {
+  font-size: 1.6rem;
+}
+
+main {
+  max-width: 520px;
+  width: 100%;
+  margin: 1rem auto;
+  padding: 0 0.5rem;
+  flex: 1;
+}
+
+.review-form, .confirmation-box {
+  background-color: var(--form-bg);
+  padding: 1.4rem;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+}
+
+.form-group {
+  margin-bottom: 1.25rem;
+  border: none;
+}
+
+label, legend {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+.req {
+  color: var(--req-red);
+}
+
+.optional {
+  color: var(--accent-blue);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.italic {
+  font-style: italic;
+  font-weight: 400;
+  display: block;
+  font-size: 0.9rem;
+}
+
+select,
+input[type="date"],
+input[type="text"],
+textarea {
+  width: 100%;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+  background-color: #ffffff;
+  color: var(--text-dark);
+}
+
+select:focus,
+input:focus,
+textarea:focus {
+  outline: 2px solid var(--accent-blue);
+  outline-offset: 1px;
+}
+
+/* Star Rating Layout */
+.star-container {
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  padding-top: 0.25rem;
+}
+
+.star-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.star-item label {
+  margin: 0;
+  font-size: 1.15rem;
+  color: var(--primary-color);
+  cursor: pointer;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--primary-color);
+  cursor: pointer;
+}
+
+/* Checkboxes */
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  cursor: pointer;
+}
+
+/* Submit Button */
+.submit-btn {
+  width: 100%;
+  padding: 0.85rem;
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  font-weight: 600;
+  background-color: var(--primary-color);
+  color: var(--text-light);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.submit-btn:hover {
+  background-color: var(--primary-hover);
+}
+
+/* Confirmation Page */
+.confirmation-box {
+  text-align: center;
+  padding: 2.25rem 1.25rem;
+}
+
+.confirmation-box h2 {
+  margin-bottom: 0.5rem;
+  color: var(--primary-color);
+}
+
+.counter-text {
+  margin: 1.25rem 0;
+  font-size: 1.1rem;
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.7rem 1.3rem;
+  background-color: var(--primary-color);
+  color: var(--text-light);
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.back-link:hover {
+  background-color: var(--primary-hover);
+}
+
+footer {
+  font-size: 0.9rem;
+}
+
+footer p + p {
+  margin-top: 0.25rem;
+  font-size: 0.85rem;
+  color: #cbd5e1;
+}
