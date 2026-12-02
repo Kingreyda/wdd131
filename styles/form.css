@@ -1,10 +1,13 @@
 :root {
-  --primary-color: #0f2942;     /* Deep Navy */
+  --primary-color: #0f2942;
   --primary-hover: #183d61;
-  --form-bg: #e6eef5;           /* Soft Slate/Ice Blue */
+  --form-bg: #e6eef5;
   --page-bg: #f4f7fa;
+  --card-white: #ffffff;
+  --card-border: #cbd5e1;
   --text-dark: #111827;
   --text-light: #ffffff;
+  --footer-muted: #cbd5e1;
   --accent-blue: #1d4ed8;
   --req-red: #b91c1c;
   --border-color: #94a3b8;
@@ -59,7 +62,7 @@ main {
   background-color: var(--form-bg);
   padding: 1.4rem;
   border-radius: 8px;
-  border: 1px solid #cbd5e1;
+  border: 1px solid var(--card-border);
 }
 
 .form-group {
@@ -100,7 +103,7 @@ textarea {
   border-radius: 6px;
   font-size: 1rem;
   font-family: inherit;
-  background-color: #ffffff;
+  background-color: var(--card-white);
   color: var(--text-dark);
 }
 
@@ -111,7 +114,6 @@ textarea:focus {
   outline-offset: 1px;
 }
 
-/* Star Rating Layout */
 .star-container {
   display: flex;
   justify-content: space-between;
@@ -141,7 +143,6 @@ input[type="checkbox"] {
   cursor: pointer;
 }
 
-/* Checkboxes */
 .checkbox-label {
   display: flex;
   align-items: center;
@@ -151,7 +152,6 @@ input[type="checkbox"] {
   cursor: pointer;
 }
 
-/* Submit Button */
 .submit-btn {
   width: 100%;
   padding: 0.85rem;
@@ -170,7 +170,6 @@ input[type="checkbox"] {
   background-color: var(--primary-hover);
 }
 
-/* Confirmation Page */
 .confirmation-box {
   text-align: center;
   padding: 2.25rem 1.25rem;
@@ -208,5 +207,5 @@ footer {
 footer p + p {
   margin-top: 0.25rem;
   font-size: 0.85rem;
-  color: #cbd5e1;
+  color: var(--footer-muted);
 }
